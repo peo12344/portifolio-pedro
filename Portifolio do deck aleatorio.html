@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfólio de Pedro José Malfati Ribeiro</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+        body {
+            background-color: #343a40;
+            color: white;
+            font-size: 16px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        body.light-mode {
+            background-color: #f8f9fa;
+            color: #212529;
+        }
+        .header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            position: relative;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        body.light-mode .header {
+            background-color: #0d6efd;
+            color: white;
+        }
+        .font-controls {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            display: flex;
+            gap: 5px;
+        }
+        .font-controls button, #toggle-mode {
+            background-color: #0056b3;
+            border: none;
+            color: white;
+            padding: 5px 10px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        .font-controls button:hover, #toggle-mode:hover {
+            background-color: #003d80;
+        }
+        body.light-mode .font-controls button, 
+        body.light-mode #toggle-mode {
+            background-color: #0d6efd;
+            color: white;
+        }
+        body.light-mode .font-controls button:hover,
+        body.light-mode #toggle-mode:hover {
+            background-color: #084298;
+        }
+        .content {
+            margin: 20px;
+            transition: color 0.3s;
+        }
+        h2 {
+            text-align: center;
+        }
+        .image-container {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .image-container img {
+            width: 200px; /* Aumentado */
+            border-radius: 8px;
+            object-fit: contain;
+            background-color: white;
+            padding: 5px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.3);
+        }
+        .separator-image {
+            display: block;
+            margin: 20px auto;
+            max-width: 140px; /* Aumentado */
+            border-radius: 8px;
+            background-color: white;
+            padding: 5px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.3);
+        }
+        a {
+            color: #007bff;
+            transition: color 0.3s;
+        }
+        body.light-mode a {
+            color: #0d6efd;
+        }
+
+        /* Efeito fade-in inicial */
+        .fade-in-element {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-in-element.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header fade-in-element">
+        <h1>Pedro José Malfati Ribeiro</h1>
+        <p>16 anos</p>
+        <div class="font-controls" aria-label="Controle de tamanho da fonte">
+            <button id="increase-font" aria-label="Aumentar fonte">A+</button>
+            <button id="decrease-font" aria-label="Diminuir fonte">A-</button>
+            <button id="toggle-mode" aria-label="Alternar modo claro/escuro">Modo Claro</button>
+        </div>
+    </div>
+
+    <div class="content" id="content">
+        <h2 class="fade-in-element">Informações de Contato</h2>
+        <ul class="list-unstyled text-center fade-in-element">
+            <li><strong>Email:</strong> <a href="mailto:pedromalfati@gmail.com">pedromalfati@gmail.com</a></li>
+            <li><strong>Telefone:</strong> 17 98177-7777</li>
+        </ul>
+
+        <h2 class="fade-in-element">Educação</h2>
+        <p class="text-center fade-in-element">Estudante da escola de período integral Amira Honsi Chalela.</p>
+        <p class="text-center fade-in-element">Cursando edição de vídeo e criação de composições.</p>
+
+        <h2 class="fade-in-element">O que é um Designer Gráfico?</h2>
+        <p class="fade-in-element">
+            Um designer gráfico é um profissional que cria conceitos visuais para comunicar ideias que inspiram, informam e cativam os consumidores. Ele utiliza elementos como tipografia, imagens, cores e layout para desenvolver materiais gráficos para mídias impressas e digitais.
+        </p>
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=100&q=80" alt="Pessoa trabalhando em design gráfico" class="separator-image fade-in-element" />
+
+        <h2 class="fade-in-element">Como um Editor de Vídeos Trabalha?</h2>
+        <p class="fade-in-element">
+            Um editor de vídeos trabalha selecionando, cortando e organizando filmagens para criar uma narrativa coerente e envolvente. Ele utiliza softwares especializados para adicionar efeitos, transições, áudio e correção de cor, garantindo que o produto final seja profissional e atraente.
+        </p>
+        <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=100&q=80" alt="Editor de vídeo trabalhando em computador" class="separator-image fade-in-element" />
+
+        <h2 class="fade-in-element">Imagens</h2>
+        <div class="image-container fade-in-element" aria-label="Logos e imagens relacionadas">
+            <!-- Foto de uma estação de trabalho para edição de vídeo -->
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=150&q=80" alt="Estação de trabalho para edição de vídeo" />
+
+            <!-- Foto de computador moderno -->
+            <img src="https://images.unsplash.com/photo-1518773553398-650c184e0bb3?auto=format&fit=crop&w=150&q=80" alt="Computador moderno" />
+
+            <!-- Foto de software de edição de vídeo na tela -->
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=150&q=80" alt="Software de edição de vídeo na tela" />
+        </div>
+    </div>
+
+    <script>
+        const content = document.getElementById('content');
+        const increaseBtn = document.getElementById('increase-font');
+        const decreaseBtn = document.getElementById('decrease-font');
+        const toggleModeBtn = document.getElementById('toggle-mode');
+        const body = document.body;
+
+        const minFontSize = 12;
+        const maxFontSize = 30;
+
+        function getFontSize() {
+            return parseFloat(window.getComputedStyle(content, null).getPropertyValue('font-size'));
+        }
+
+        increaseBtn.addEventListener('click', () => {
+            let currentSize = getFontSize();
+            if (currentSize < maxFontSize) {
+                content.style.fontSize = (currentSize + 2) + 'px';
+            }
+        });
+
+        decreaseBtn.addEventListener('click', () => {
+            let currentSize = getFontSize();
+            if (currentSize > minFontSize) {
+                content.style.fontSize = (currentSize - 2) + 'px';
+            }
+        });
+
+        toggleModeBtn.addEventListener('click', () => {
+            body.classList.toggle('light-mode');
+            if(body.classList.contains('light-mode')) {
+                toggleModeBtn.textContent = 'Modo Escuro';
+                toggleModeBtn.setAttribute('aria-label', 'Alternar para modo escuro');
+            } else {
+                toggleModeBtn.textContent = 'Modo Claro';
+                toggleModeBtn.setAttribute('aria-label', 'Alternar para modo claro');
+            }
+        });
+
+        // Função para verificar se um elemento está visível na viewport
+        function isInViewport(element) {
+            const rect = element.getBoundingClientRect();
+            return (
+                rect.top <= (window.innerHeight || document.documentElement.clientHeight) * 0.9 &&
+                rect.bottom >= 0
+            );
+        }
+
+        // Seleciona todos os elementos que terão o efeito fade-in
+        const fadeElements = document.querySelectorAll('.fade-in-element');
+
+        function checkFadeIn() {
+            fadeElements.forEach(el => {
+                if (isInViewport(el)) {
+                    el.classList.add('visible');
+                }
+            });
+        }
+
+        // Verifica no scroll e no carregamento da página
+        window.addEventListener('scroll', checkFadeIn);
+        window.addEventListener('load', checkFadeIn);
+    </script>
+</body>
+</html>
